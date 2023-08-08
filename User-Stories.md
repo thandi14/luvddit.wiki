@@ -47,6 +47,20 @@ Update a Comment:
 Delete a Comment:
 * When a user clicks on a post, they will be able to delete it.
 
+# Feature: Votes
+
+View all votes:
+* When a user clicks on a post, they will be able to see all the votes for the post.
+
+Create a vote:
+* When a user clicks on a uparrow, they should be able to upvote on a post.
+
+Update a vote:
+* When a user clicks on a uparrow or downarrow, they will be able to update it.
+
+Delete a Comment:
+* When a user clicks on the same arrow, they will be able to remove it.
+
 # Feature: Search - BONUS
 * Users should be able to search for Products.
 * Users should be able to view the results of their search.
