@@ -1,6 +1,9 @@
 # Landing Page (all Posts/Communites): 
 ![image2](https://github.com/thandi14/luvddit/assets/123023088/99a0deca-1e58-4383-b478-48f9acb98d9e)
 
+# Login/Sign up:
+![Screen Shot 2023-08-08 at 11 53 12 AM](https://github.com/thandi14/luvddit/assets/123023088/86d4fb19-6a10-42a8-bcc8-f47c7aea0852)
+
 # All user Posts/communities:
 ![image3](https://github.com/thandi14/luvddit/assets/123023088/36ff5a2f-b72f-425e-8a86-8c60f01768c6)
 
