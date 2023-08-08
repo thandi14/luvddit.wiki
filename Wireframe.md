@@ -15,3 +15,7 @@
 
 # Community details:
 ![image1](https://github.com/thandi14/luvddit/assets/123023088/82ab9850-ded1-45ca-9a18-03186691d821)
+
+# Create Community:
+![image0](https://github.com/thandi14/luvddit/assets/123023088/ba5f76e1-6c54-4d7c-bc62-0042e560f829)
+
