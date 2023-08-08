@@ -65,6 +65,6 @@ Delete a Comment:
 * Users should be able to search for Products.
 * Users should be able to view the results of their search.
 
-# Feature: Search - BONUS
+# Feature: Profile - BONUS
 * Users should be able to see all their posts and communities.
 * Users should be able to view their personal information.
