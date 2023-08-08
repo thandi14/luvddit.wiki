@@ -13,6 +13,7 @@ Votes – Partial Crud: 
 Users should be able to view all votes on a post. Users should be able to create a vote for a post. Users should be able to update their vote for a post. Users should be able to delete their vote from a post.
 
 Comments – Partial Crud: 
-Users should be able to view all comments added to their post. Users should be able to add comments to their post. Users should be able to remove comments from their post.
+Users should be able to view all comments added to their post. Users should be able to add comments to their post.
+ Users should be able to remove comments from their post.
 
 Search – Bonus Users should be able to search for posts/communities. Users should be able to view the results of their search.
