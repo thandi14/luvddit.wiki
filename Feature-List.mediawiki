@@ -16,4 +16,5 @@ Comments – Partial Crud: 
 Users should be able to view all comments added to their post. Users should be able to add comments to their post.
  Users should be able to remove comments from their post.
 
-Search – Bonus Users should be able to search for posts/communities. Users should be able to view the results of their search.
+Search – Bonus 
+Users should be able to search for posts/communities. Users should be able to view the results of their search.
